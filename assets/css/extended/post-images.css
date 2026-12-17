@@ -1,0 +1,5 @@
+/* Images with width and height set keep their proportions when scaled down. The
+   browser then reserves their space before they load, so heading links land right. */
+.post-content img {
+    height: auto;
+}

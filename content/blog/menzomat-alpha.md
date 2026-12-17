@@ -5,7 +5,7 @@ draft = false
 description = 'Znaš onaj momenat kad čekaš 5 minuta ispred automata u menzi samo da proveriš da li imaš uplaćen ručak? Šta ako ti kažem da postoji lakši način?'
 tags = ['menzomat', 'testing', 'announcement']
 [cover]
-image = '/menzomat/banner.png'
+image = '/menzomat/old-banner.png'
 alt = 'Menzomat app'
 hiddenInSingle = true
 +++
