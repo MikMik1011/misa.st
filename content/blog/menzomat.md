@@ -2,7 +2,7 @@
 title = 'Kako sam napravio Menzomat i rešio veliki problem studenata'
 date = 2026-12-17T20:00:00+01:00
 draft = false
-description = 'Studenti su do sada stajali u redovima u menzi da bi na aparatu očitali stanje studentske kartice, a niko nije ni skontao da čitač zapravo nosimo u svom džepu svaki dan.'
+description = 'Studenti su do sada stajali u redovima u menzi da bi na aparatu očitali stanje studentske kartice, a nisu ni bili svesni da čitač zapravo nose u svom džepu svaki dan.'
 tags = ['menzomat', 'release', 'announcement']
 ShowToc = true
 [cover]
@@ -58,7 +58,7 @@ Prošle godine, negde oko novembra, odlučio sam da to i proverim. Skidao sam re
 
 Skenirao sam karticu i, gle čuda, dobio sam memory dump na tacni i video svoje podatke, kao što su ime, prezime, JMBG i broj indeksa.
 
-{{< figure src="/menzomat/release-post/taginfo-dump.png" alt="Dump memorije kartice za menzu" width="1052" height="1097" align="center" >}}
+{{< figure src="/menzomat/release-post/taginfo-dump.png" caption="Dump memorije kartice za menzu" width="1052" height="1097" align="center" >}}
 
 Krenuo sam dublje da čitam hex dump i video bajtove koji označavaju datume i količine obroka, ali nisam mogao precizno da znam šta koji bajt tačno predstavlja, te sam odlučio da se time ozbiljnije pozabavim.
 
@@ -102,17 +102,17 @@ Iako sam sve ove podatke izmapirao prošle godine i želeo da nekako ovaj pronal
 
 U oktobru ove godine sam diplomirao na PMF-u i u istom periodu sam uspeo i da završim u bolnici na nekih desetak dana. Kako nisam imao šta da radim dok sam bio tamo, u dokolici sam odlučio da pošaljem Claudeu link do Gista i sve moje dumpove i da vidim da li bi Claude mogao od toga da napravi aplikaciju koja je zapravo upotrebljiva.
 
-{{< figure src="/menzomat/release-post/first-claude-message.png" alt="Prvi chat sa Claudeom oko kartica za menzu" width="810" height="914" align="center" >}}
+{{< figure src="/menzomat/release-post/first-claude-message.png" caption="Prvi chat sa Claudeom oko kartica za menzu" width="810" height="914" align="center" >}}
 
 Nakon par iteracija planiranja, gde smo pregovarali o arhitekturi i dizajnu koda, dizajnu aplikacije i smernicama tokom same izrade, došli smo do nekog plana sa kojim sam bio zadovoljan i rekao sam mu da ga implementira. Rezultat koji sam dobio je izgledao otprilike ovako:
 
-{{< figure src="/menzomat/release-post/prototype-screenshot.png" alt="Prototip aplikacije" width="300" height="531" align="center" >}}
+{{< figure src="/menzomat/release-post/prototype-screenshot.png" caption="Prototip aplikacije" width="300" height="531" align="center" >}}
 
 Nije bilo baš nešto lepo, ali je radilo! _(graphic design is my passion momenat)_
 
 Pokazao sam ovo svom društvu i bili su oduševljeni do te mere da su mi gotovo svakodnevno tražili da je skinu. Odlučio sam da aplikaciju malo doteram i podelim instalaciju alpha verzije u grupnom četu.
 
-{{< figure src="/menzomat/release-post/0.1.0-alpha-screenshot.png" alt="Prva alpha verzija aplikacije" width="300" height="428" align="center" >}}
+{{< figure src="/menzomat/release-post/0.1.0-alpha-screenshot.png" caption="Prva alpha verzija aplikacije" width="300" height="428" align="center" >}}
 
 Nakon par dana su mi se javile i neke kolege kojima nisam pričao o Menzomatu. Ispostavilo se da je instalacija krenula da kruži od čoveka do čoveka i da se širi kao korona. Tada sam shvatio da nema nazad i da ću morati zvanično da objavim aplikaciju na Play prodavnici kako bi mogli svi korisnici da dobiju ažuriranja (koja su tada bila preko potrebna jer je aplikacija bila daleko od gotove).
 
@@ -124,7 +124,7 @@ Napisao sam (moj prvi) post na ovom blogu gde sam objasnio problematiku, šta je
 
 Kada sam sutradan ušao u statistiku, imao sam šta i da vidim! Za samo 24 sata se skoro 200 ljudi pridružilo testerima i preuzelo aplikaciju, a link objave na blogu se proširio toliko da su mi čak i drugovi iz Beograda slali screenshotove kako drugi studenti dele objavu u svojim grupama smera!
 
-{{< figure src="/menzomat/release-post/closed-beta-stats.png" alt="Statistika closed bete" width="1670" height="436" align="center" >}}
+{{< figure src="/menzomat/release-post/closed-beta-stats.png" caption="Statistika closed bete" width="1670" height="436" align="center" >}}
 
 Dobio sam dosta povratnih informacija, kako o numeraciji fakulteta, tako i o nekim bugovima koje smo ispeglali. \
 Poseban shoutout ide za Mariju sa MATF-a, koja mi je poslala oko desetak dumpova i pomogla da skontam razlike između novosadskih i beogradskih kartica :D
