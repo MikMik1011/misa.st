@@ -43,6 +43,16 @@ I specialize in backend development with Node.js and Python, API design, and sec
 
 ## Technical Projects
 
+### Menzomat - Student Canteen Card Reader
+**Personal Project** | 2025 - Present
+
+- Reverse-engineered the undocumented MIFARE DESFire student canteen card format by diffing memory dumps, then built an offline, open-source Android app that reads meal balances over NFC; nearly 200 testers joined in the first 24 hours, and found and reported an Android NFC regression to Google and GrapheneOS
+
+**Tech Stack:** Kotlin Multiplatform, Compose Multiplatform, NFC, MIFARE DESFire  
+**GitHub:** https://github.com/MikMik1011/menzomat
+
+---
+
 ### Indeksomator - Student Entry/Exit Tracking System
 **Developer (studentinovisad)** | Dec 2024 - Feb 2025
 
